@@ -1,0 +1,16 @@
+{
+    "name": "julian/institucion-educativa",
+    "autoload": {
+        "psr-4": {
+            "Model\\": "src/Model/",
+            "Controller\\": "src/Controller/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Julian",
+            "email": "tucorreo@example.com"
+        }
+    ],
+    "require": {}
+}

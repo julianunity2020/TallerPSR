@@ -1,0 +1,15 @@
+{
+    "name": "julian/bus",
+    "autoload": {
+        "psr-4": {
+            "Model\\": "src/Model/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Julian",
+            "email": "tucorreo@example.com"
+        }
+    ],
+    "require": {}
+}
